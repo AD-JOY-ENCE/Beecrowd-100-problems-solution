@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main()
+{
+    int i,x;
+    a:
+    scanf("%d",&x);
+    while (x != 0)
+    {
+    for(i=1;i<x;i++)
+    {
+    printf("%d ",i);}
+printf("%d\n", x);
+        goto a;
+    }
+}
+
